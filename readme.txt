@@ -176,6 +176,9 @@ Yes, we provide support through the WordPress.org support forum. For premium sup
 
 == Changelog ==
 
+= 1.0.1 - 2026-07-14 =
+* System improved
+
 = 1.0.0 - 2026-01-04 =
 * Initial release
 * Custom FAQ post type

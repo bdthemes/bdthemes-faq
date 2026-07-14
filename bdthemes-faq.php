@@ -4,7 +4,7 @@
  * Plugin Name: BdThemes FAQ
  * Plugin URI: https://bdthemes.com/plugins/bdthemes-faq/
  * Description: This plugin will create a faq custom post type.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: BdThemes
  * Author URI: https://bdthemes.com/
  * Text Domain: bdthemes-faq
